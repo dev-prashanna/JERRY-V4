@@ -1,5 +1,7 @@
 # JERRY V4
 
+[![JERRY project video: Giving AI a Physical Interface](images/jerry-project-video-thumbnail.jpeg)](https://youtu.be/EUGx84GmfJs?si=eobNRmJOGNYHpYle)
+
 JERRY is a phone-faced ESP32 rover controlled from a laptop dashboard. The phone streams camera video, plays speech, and renders an animated face. AURA on the laptop handles voice, perception, memory, and the Luna medium Codex agent. The ESP32 firmware owns the front IR obstacle stop and bounded motor leases.
 
 ![JERRY physical robot, front view](images/jerry-front.jpeg)
