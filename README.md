@@ -31,6 +31,17 @@ This repository does not include API keys, Wi-Fi credentials, live camera links,
 5. Put the locally obtained Whisper, Kokoro, and Moondream model assets under `models/` as configured in `AURA/config/settings.py`.
 6. Start the laptop dashboard with `./run_phone_jerry.sh`. The separate `./run_aura_mcp.sh` and `./run_robot_http_mcp.sh` scripts launch the Codex tool servers.
 
+## Gazebo simulation
+
+The Gazebo and ROS 2 simulation source is in `simulation/`. On Ubuntu with ROS 2 Jazzy and Gazebo Harmonic installed, build the model and launch the standalone simulator:
+
+```bash
+simulation/setup.sh
+simulation/run_gazebo.sh
+```
+
+See [simulation setup and behavior](simulation/README.md) for the camera topics, world options, and the integrated dashboard requirements.
+
 ## ESP32 firmware
 
 Copy `esp32-robot-safety/include/secrets.example.h` to `esp32-robot-safety/include/secrets.h` and set the robot's Wi-Fi credentials. Build and flash from `esp32-robot-safety/` with PlatformIO using `platformio.ini`. Keep `secrets.h` private.
