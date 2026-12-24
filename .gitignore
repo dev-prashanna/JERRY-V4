@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.mypy_cache/
+
+# Local credentials and device addresses
+AURA/.env
+esp32-robot-safety/include/secrets.h
+url.txt
+robot_url.txt
+*.p12
+*.keystore
+*.jks
+
+# Runtime and generated data
+models/
+AURA/logs/
+AURA/outputs/
+AURA/benchmarks/
+android-phone-camera/build/
+esp32-robot-safety/.pio/
+*.db
+*.sqlite*
+*.log
